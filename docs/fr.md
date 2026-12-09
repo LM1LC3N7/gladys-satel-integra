@@ -175,3 +175,5 @@ Tout reste sur votre réseau : l'intégration ne parle qu'au module ETHM-1.
 
 Apache-2.0. Logique de protocole portée de satel-integra 1.5.0 (MIT,
 Krzysztof Machelski) : voir `THIRD_PARTY_NOTICES.md`.
+
+Satel et son logo sont des marques de SATEL sp. z o.o. Cette intégration est non officielle, sans lien avec SATEL sp. z o.o. ni approuvée par SATEL sp. z o.o.

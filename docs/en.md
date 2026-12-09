@@ -166,3 +166,5 @@ module.
 
 Apache-2.0. Protocol logic ported from satel-integra 1.5.0 (MIT, Krzysztof
 Machelski): see `THIRD_PARTY_NOTICES.md`.
+
+Satel and its logo are trademarks of SATEL sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by SATEL sp. z o.o.

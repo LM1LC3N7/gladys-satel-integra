@@ -74,3 +74,5 @@ read again right before the write; after a command timed out, a result is
 treated as ambiguous for 10 s; a user code refused by the panel is never
 sent again by itself. Zone temperatures, partition clearing (0x85) and the
 event log are not ported.
+
+Satel and its logo are trademarks of SATEL sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by SATEL sp. z o.o.

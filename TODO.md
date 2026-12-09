@@ -140,6 +140,7 @@ up to date at the end of every milestone.
   no end-to-end test in a container; the store validator
   (`npx github:GladysAssistant/integration-store .`) cannot be run from the
   agent session; never run against a real panel.
+- Logo (2026-12-09): official, header of satel.pl (wp-content/uploads/2019/03/logo-satel.svg); legal notice (satel.pl/firma/zastrzezenia-prawne) is a general clause on the site and its design, no brand rule; owner SATEL sp. z o.o. read there.
 
 ## Decisions after the review (2026-10-19)
 

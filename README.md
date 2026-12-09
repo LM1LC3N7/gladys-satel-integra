@@ -48,3 +48,5 @@ module). See `CLAUDE.md` and `TODO.md`.
 Apache-2.0 (`LICENSE`). The protocol is ported from
 [satel-integra](https://github.com/c-soft/satel_integra) 1.5.0 by Krzysztof
 Machelski and contributors (MIT): see `THIRD_PARTY_NOTICES.md`.
+
+Satel and its logo are trademarks of SATEL sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by SATEL sp. z o.o.
